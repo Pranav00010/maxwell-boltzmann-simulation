@@ -38,8 +38,6 @@ colors[2] = "orange"
 colors[3] = "yellow"
 colors[4] = "green"
 
-
-
 def moveParticles():
     for i in range(numberOfParticles):
         x[i] = x[i] + vx[i] * timeStep
@@ -86,16 +84,11 @@ def averageEnergy():
 def temperature():
     return (2/3)*averageEnergy()/boltzmannConstant
 
-
-
 plt.ion()
 fig, ax = plt.subplots(figsize = (10, 5))
-
 ax.set_xlim(-half,half)
 ax.set_ylim(-half,half)
-
 ax.set_aspect("equal")
-
 dots = ax.scatter(x,y,s=200,c=colors)
 temperatureText = ax.text(0.97,0.97,"",ha = "right", va = "top")
 
