@@ -15,7 +15,7 @@ timeStep = 50E-6
 numberOfParticles = 20
 box = 2.0
 half = box/2
-radiusOfParticles = 0.02
+radiusOfParticles = 0.04
 stepsPerFrame = 5
 nFrames = 2400 
 
@@ -79,15 +79,13 @@ def handleCollisions():
 
 
 plt.ion()
-fig, ax = plt.subplots(figsize = (5, 5))
+fig, ax = plt.subplots(figsize = (10, 5))
 
 ax.set_xlim(-half,half)
 ax.set_ylim(-half,half)
 
 ax.set_aspect("equal")
 
-ax.set_xticks([])
-ax.set_yticks([])
 
 dots = ax.scatter(x,y,s=200,c=colors)
 
