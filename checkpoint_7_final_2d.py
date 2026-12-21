@@ -12,7 +12,7 @@ mass = (127/avogadroConstant)/1000
 initialTemperature = 293.15
 timeStep = 50E-6
 
-numberOfParticles = 200
+numberOfParticles = 100
 box = 2.0
 half = box/2
 radiusOfParticles = 0.04
