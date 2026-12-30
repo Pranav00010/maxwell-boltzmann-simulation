@@ -8,7 +8,7 @@ plt.style.use("dark_background")
 
 boltzmannConstant = 1.380649E-23
 avogadroConstant = 6.022E23
-mass = (127/avogadroConstant)/1000
+mass = (131.3/avogadroConstant)/1000
 initialTemperature = 293.15
 timeStep = 50E-6
 
